@@ -1,0 +1,39 @@
+Item,Designator,Qty,MPN,Description,Package,Notes
+1,U1,1,STM32H743ZIT6,USB audio and routing MCU,LQFP-144,Assign pins in CubeMX first
+2,U2,1,USB3300-EZK,USB 2.0 HS ULPI PHY,QFN-32,Copy Microchip reference circuit
+3,U3-U10,8,ESP32-WROOM-32UE-N16,Classic Bluetooth A2DP modules,Module,Do not substitute ESP32-S3/C3
+4,ANT1-ANT8,8,2.4GHz 50ohm IPEX antenna,External antennas,External,Use approved antenna and cable
+5,U11-U14,4,74LVC125APW,Quad buffers for SPI fanout,TSSOP-14,Independent CLK/MOSI branch drivers
+6,U15,1,W25Q64JVSSIQ,64Mbit QSPI Flash,SOIC-8,Optional for V0.1
+7,U16-U18,3,TPS62132RGTR,Fixed 3.3V 3A synchronous buck,VQFN-16,One digital and two Bluetooth rails; TPS62133 is fixed 5V and must not be substituted
+8,J1,1,USB-C USB2 receptacle,USB data connector,SMD-TH,Verify supplier footprint
+9,J2,1,5V 5A terminal block,Power input,TH,Prototype power connector
+10,D1,1,USBLC6-2SC6,USB D+/D- ESD,SOT-23-6,Place at J1
+11,D2,1,SMBJ5.0A,5V input TVS,SMB,Check adapter tolerance
+12,F1,1,5A fuse,Input protection,TH-SMD,Choose replaceable or resettable type
+13,Y1,1,25MHz 8pF crystal,STM32 HSE,3225,Calculate load capacitors
+14,X1,1,SG-210STF-24.5760ML,Audio clock oscillator,3225,+/-10ppm or better
+15,X2,1,OT2EL4C4JI-111OLP-24M,USB PHY 24MHz reference clock,SMD3225-4P,LCSC C5203548; 3.3V CMOS; output through 33R to USB3300 XI
+16,L1-L3,3,2.2uH shielded >=4A,Buck inductors,SMD,Select per regulator reference design
+17,L4-L14,11,BLM18PG471SN1D,Ferrite beads,0603,Check DC current
+18,J3,1,Cortex 2x5 1.27mm,STM32 SWD header,TH,Include NRST and VTref
+19,H1-H8,8,1x4 2.54mm,ESP UART debug headers,TH,Pin1 GND; pin2 ESP TXD; pin3 ESP RXD; pin4 VTref only, do not power ESP from adapter
+20,RCC1-RCC2,2,5.1k 1%,USB-C Rd,0603,CC1/CC2 to GND
+21,R_SPI,24,33R 1%,SPI source termination and MISO isolation,0603,SCK/MOSI fitted; MISO resistors DNP until ESP MISO tri-state is verified
+22,R_CS,8,10k 1%,SPI CS pullups,0603,BT1-BT4 pull to +3V3_BT_A; BT5-BT8 pull to +3V3_BT_B
+23,R_EN,8,10k 1%,ESP EN pullups,0603,EN to 3V3
+24,C_EN,8,1uF X7R,ESP reset delay,0603,EN to GND
+25,R_BOOT,8,10k 1%,ESP GPIO0 pullups,0603,GPIO0 to 3V3
+26,R_NRST,1,10k 1%,STM32 reset pullup,0603,NRST to 3V3
+27,C_NRST,1,100nF X7R,STM32 reset capacitor,0603,NRST to GND
+28,C_VCAP,2,2.2uF low-ESR,STM32 VCAP capacitors,0603-0805,Never connect VCAP to 3V3
+29,R_RBIAS,1,12.0k 1%,USB3300 bias,0603,Connect per datasheet
+30,C_DECOUPLE,24,100nF X7R,Local decoupling,0402-0603,Final count follows every supply pin
+31,C_LOCAL,16,1uF X7R,Local bypass,0603,Final count follows schematic
+32,C_BT,8,10uF X7R,ESP local bulk,0805,One per module
+33,C_BT_BULK,4,220uF low-ESR,Bluetooth rail bulk,SMD-TH,One per two modules
+34,C_5V_BULK,2,470uF 10V low-ESR,Input bulk,TH-SMD,Near input and regulators
+35,SW_RST,9,Tact switch,Reset switches,SMD,ESP switches may be DNP
+36,SW_BOOT,9,Tact switch,Boot switches,SMD,ESP switches may be DNP
+37,LED1-LED10,10,LED 0603,Status indicators,0603,Add 1k-2.2k resistors
+38,TP1-TP20,20,SMD test pad,Debug test points,SMD,Power clocks reset ULPI SPI

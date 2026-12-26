@@ -1,0 +1,12 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+debug.log
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

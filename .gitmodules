@@ -1,0 +1,6 @@
+[submodule ".agents/skills/easyeda-api"]
+	path = .agents/skills/easyeda-api
+	url = https://github.com/easyeda/easyeda-api-skill.git
+[submodule "tools/easyeda-api-skill"]
+	path = tools/easyeda-api-skill
+	url = https://github.com/easyeda/easyeda-api-skill.git

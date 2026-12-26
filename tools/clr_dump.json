@@ -1,0 +1,2477 @@
+{
+  "name": "Clearance Error",
+  "list": [
+    {
+      "name": "TH Pad to Track",
+      "list": [
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to Track",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): J_SUB3_2"
+          },
+          "obj2": {
+            "typeName": "Track",
+            "suffix": ": e832"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "4.1mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30685",
+              "position": {
+                "x": 152.67623190172878,
+                "y": -511.96189825331174
+              },
+              "name": "copperThickness1oz",
+              "obj1": "ece347cbfcb0c1aae22",
+              "obj1Type": "TH Pad",
+              "obj2": "bdac77ad5a4d0a5c",
+              "obj2Type": "Track",
+              "minDistance": 0.4112308607327426,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(GND): J_SUB3_2",
+              "obj2Suffix": ": e832"
+            }
+          },
+          "objs": [
+            "ece347cbfcb0c1aae22",
+            "bdac77ad5a4d0a5c"
+          ],
+          "globalIndex": "err30685",
+          "pos": {
+            "x": 152.67623190172878,
+            "y": -511.96189825331174
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to Track"
+        }
+      ],
+      "count": 1,
+      "title": [
+        "TH Pad",
+        "to",
+        "Track",
+        "(1)"
+      ],
+      "visible": true
+    },
+    {
+      "name": "TH Pad to TH Pad",
+      "list": [
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT6_SCK): J_MB3_6"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30686",
+              "position": {
+                "x": 201.70858123444395,
+                "y": -493.4034766711874
+              },
+              "name": "copperThickness1oz",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "TH Pad",
+              "obj2": "6e9ea54e22c3a514e24",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(BT6_SCK): J_MB3_6"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e24"
+          ],
+          "globalIndex": "err30686",
+          "pos": {
+            "x": 201.70858123444395,
+            "y": -493.4034766711874
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT5_SCK): J_MB3_5"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30688",
+              "position": {
+                "x": 197.01575,
+                "y": -492.874
+              },
+              "name": "copperThickness1oz",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "TH Pad",
+              "obj2": "6e9ea54e22c3a514e23",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(BT5_SCK): J_MB3_5"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e23"
+          ],
+          "globalIndex": "err30688",
+          "pos": {
+            "x": 197.01575,
+            "y": -492.874
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(+3V3_BT_B): J_MB3_4"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30692",
+              "position": {
+                "x": 204.88975000000002,
+                "y": -500.748
+              },
+              "name": "copperThickness1oz",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "TH Pad",
+              "obj2": "6e9ea54e22c3a514e22",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(+3V3_BT_B): J_MB3_4"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e22"
+          ],
+          "globalIndex": "err30692",
+          "pos": {
+            "x": 204.88975000000002,
+            "y": -500.748
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(+3V3_BT_B): J_MB3_3"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30696",
+              "position": {
+                "x": 197.01575,
+                "y": -500.748
+              },
+              "name": "copperThickness1oz",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "TH Pad",
+              "obj2": "6e9ea54e22c3a514e21",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(+3V3_BT_B): J_MB3_3"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e21"
+          ],
+          "globalIndex": "err30696",
+          "pos": {
+            "x": 197.01575,
+            "y": -500.748
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): J_SUB4_1"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_U0TXD): H8_2"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30700",
+              "position": {
+                "x": 408.378,
+                "y": -160.2456361926701
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e21",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e10",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(GND): J_SUB4_1",
+              "obj2Suffix": "(BT8_U0TXD): H8_2"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e21",
+            "69ffb4b957d9a2d0e10"
+          ],
+          "globalIndex": "err30700",
+          "pos": {
+            "x": 408.378,
+            "y": -160.2456361926701
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): J_SUB4_2"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_U0TXD): H8_2"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30704",
+              "position": {
+                "x": 410.7353086876257,
+                "y": -155.39919426474427
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e22",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e10",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(GND): J_SUB4_2",
+              "obj2Suffix": "(BT8_U0TXD): H8_2"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e22",
+            "69ffb4b957d9a2d0e10"
+          ],
+          "globalIndex": "err30704",
+          "pos": {
+            "x": 410.7353086876257,
+            "y": -155.39919426474427
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(+3V3_BT_B): J_SUB4_3"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_U0RXD): H8_3"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30708",
+              "position": {
+                "x": 419.59876645464425,
+                "y": -159.61184019794868
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e23",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e9",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(+3V3_BT_B): J_SUB4_3",
+              "obj2Suffix": "(BT8_U0RXD): H8_3"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e23",
+            "69ffb4b957d9a2d0e9"
+          ],
+          "globalIndex": "err30708",
+          "pos": {
+            "x": 419.59876645464425,
+            "y": -159.61184019794868
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(+3V3_BT_B): J_SUB4_4"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_U0RXD): H8_3"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30712",
+              "position": {
+                "x": 419.59876645464425,
+                "y": -155.38815980205132
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e24",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e9",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(+3V3_BT_B): J_SUB4_4",
+              "obj2Suffix": "(BT8_U0RXD): H8_3"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e24",
+            "69ffb4b957d9a2d0e9"
+          ],
+          "globalIndex": "err30712",
+          "pos": {
+            "x": 419.59876645464425,
+            "y": -155.38815980205132
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(BT7_SCK): J_SUB4_5"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_3V3): H8_4"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30716",
+              "position": {
+                "x": 428.4922743356999,
+                "y": -159.5653848087507
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e25",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e8",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(BT7_SCK): J_SUB4_5",
+              "obj2Suffix": "(BT8_3V3): H8_4"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e25",
+            "69ffb4b957d9a2d0e8"
+          ],
+          "globalIndex": "err30716",
+          "pos": {
+            "x": 428.4922743356999,
+            "y": -159.5653848087507
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_SCK): J_SUB4_6"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_3V3): H8_4"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30720",
+              "position": {
+                "x": 428.4922743356999,
+                "y": -155.4346151912493
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e26",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e8",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(BT8_SCK): J_SUB4_6",
+              "obj2Suffix": "(BT8_3V3): H8_4"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e26",
+            "69ffb4b957d9a2d0e8"
+          ],
+          "globalIndex": "err30720",
+          "pos": {
+            "x": 428.4922743356999,
+            "y": -155.4346151912493
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(BT7_MOSI): J_SUB4_7"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_3V3): H8_4"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "1.8mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30724",
+              "position": {
+                "x": 432.5742265985773,
+                "y": -159.52694602371974
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e27",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e8",
+              "obj2Type": "TH Pad",
+              "minDistance": 0.1750085950884441,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(BT7_MOSI): J_SUB4_7",
+              "obj2Suffix": "(BT8_3V3): H8_4"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e27",
+            "69ffb4b957d9a2d0e8"
+          ],
+          "globalIndex": "err30724",
+          "pos": {
+            "x": 432.5742265985773,
+            "y": -159.52694602371974
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "TH Pad to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_MOSI): J_SUB4_8"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_3V3): H8_4"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "1.8mil",
+              "shouldBe": ">= 6mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30725",
+              "position": {
+                "x": 432.5742265985773,
+                "y": -155.47305397628026
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e28",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e8",
+              "obj2Type": "TH Pad",
+              "minDistance": 0.1750085950884441,
+              "clearance": 0.59843,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1
+              ],
+              "obj1Suffix": "(BT8_MOSI): J_SUB4_8",
+              "obj2Suffix": "(BT8_3V3): H8_4"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e28",
+            "69ffb4b957d9a2d0e8"
+          ],
+          "globalIndex": "err30725",
+          "pos": {
+            "x": 432.5742265985773,
+            "y": -155.47305397628026
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to TH Pad"
+        }
+      ],
+      "count": 12,
+      "title": [
+        "TH Pad",
+        "to",
+        "TH Pad",
+        "(12)"
+      ],
+      "visible": true
+    },
+    {
+      "name": "Hole to TH Pad",
+      "list": [
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT6_SCK): J_MB3_6"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30687",
+              "position": {
+                "x": 201.8197720802479,
+                "y": -493.14573533036776
+              },
+              "name": "copperThickness1oz",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "TH Pad",
+              "obj2": "6e9ea54e22c3a514e24",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1,
+                12
+              ],
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(BT6_SCK): J_MB3_6"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e24"
+          ],
+          "globalIndex": "err30687",
+          "pos": {
+            "x": 201.8197720802479,
+            "y": -493.14573533036776
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT5_SCK): J_MB3_5"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30689",
+              "position": {
+                "x": 194.1802279197521,
+                "y": -493.14573533036776
+              },
+              "name": "copperThickness1oz",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "TH Pad",
+              "obj2": "6e9ea54e22c3a514e23",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1,
+                12
+              ],
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(BT5_SCK): J_MB3_5"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e23"
+          ],
+          "globalIndex": "err30689",
+          "pos": {
+            "x": 194.1802279197521,
+            "y": -493.14573533036776
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(+3V3_BT_B): J_MB3_4"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30694",
+              "position": {
+                "x": 201.937,
+                "y": -498.9763
+              },
+              "name": "copperThickness1oz",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "TH Pad",
+              "obj2": "6e9ea54e22c3a514e22",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1,
+                12
+              ],
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(+3V3_BT_B): J_MB3_4"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e22"
+          ],
+          "globalIndex": "err30694",
+          "pos": {
+            "x": 201.937,
+            "y": -498.9763
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(+3V3_BT_B): J_MB3_4"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30695",
+              "position": {
+                "x": 204.88975000000002,
+                "y": -500.748
+              },
+              "name": "copperThickness1oz",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "Hole",
+              "obj2": "6e9ea54e22c3a514e22",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                12,
+                1
+              ],
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(+3V3_BT_B): J_MB3_4"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e22"
+          ],
+          "globalIndex": "err30695",
+          "pos": {
+            "x": 204.88975000000002,
+            "y": -500.748
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(+3V3_BT_B): J_MB3_3"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30698",
+              "position": {
+                "x": 194.063,
+                "y": -498.9763
+              },
+              "name": "copperThickness1oz",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "TH Pad",
+              "obj2": "6e9ea54e22c3a514e21",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1,
+                12
+              ],
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(+3V3_BT_B): J_MB3_3"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e21"
+          ],
+          "globalIndex": "err30698",
+          "pos": {
+            "x": 194.063,
+            "y": -498.9763
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(+3V3_BT_B): J_MB3_3"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30699",
+              "position": {
+                "x": 197.01575,
+                "y": -500.748
+              },
+              "name": "copperThickness1oz",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "Hole",
+              "obj2": "6e9ea54e22c3a514e21",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                12,
+                1
+              ],
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(+3V3_BT_B): J_MB3_3"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e21"
+          ],
+          "globalIndex": "err30699",
+          "pos": {
+            "x": 197.01575,
+            "y": -500.748
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): J_SUB4_1"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT8_U0TXD): H8_2"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30702",
+              "position": {
+                "x": 408.378,
+                "y": -158.6835448491713
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e21",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e10",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1,
+                12
+              ],
+              "obj1Suffix": "(GND): J_SUB4_1",
+              "obj2Suffix": "(BT8_U0TXD): H8_2"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e21",
+            "69ffb4b957d9a2d0e10"
+          ],
+          "globalIndex": "err30702",
+          "pos": {
+            "x": 408.378,
+            "y": -158.6835448491713
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(GND): J_SUB4_1"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_U0TXD): H8_2"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30703",
+              "position": {
+                "x": 410.9634064823481,
+                "y": -160.25249007329802
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e21",
+              "obj1Type": "Hole",
+              "obj2": "69ffb4b957d9a2d0e10",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                12,
+                1
+              ],
+              "obj1Suffix": "(GND): J_SUB4_1",
+              "obj2Suffix": "(BT8_U0TXD): H8_2"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e21",
+            "69ffb4b957d9a2d0e10"
+          ],
+          "globalIndex": "err30703",
+          "pos": {
+            "x": 410.9634064823481,
+            "y": -160.25249007329802
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(GND): J_SUB4_2"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT8_U0TXD): H8_2"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30706",
+              "position": {
+                "x": 410.49225228338264,
+                "y": -156.09361593637323
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e22",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e10",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1,
+                12
+              ],
+              "obj1Suffix": "(GND): J_SUB4_2",
+              "obj2Suffix": "(BT8_U0TXD): H8_2"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e22",
+            "69ffb4b957d9a2d0e10"
+          ],
+          "globalIndex": "err30706",
+          "pos": {
+            "x": 410.49225228338264,
+            "y": -156.09361593637323
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(GND): J_SUB4_2"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_U0TXD): H8_2"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30707",
+              "position": {
+                "x": 410.9634064823481,
+                "y": -154.74750992670198
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e22",
+              "obj1Type": "Hole",
+              "obj2": "69ffb4b957d9a2d0e10",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                12,
+                1
+              ],
+              "obj1Suffix": "(GND): J_SUB4_2",
+              "obj2Suffix": "(BT8_U0TXD): H8_2"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e22",
+            "69ffb4b957d9a2d0e10"
+          ],
+          "globalIndex": "err30707",
+          "pos": {
+            "x": 410.9634064823481,
+            "y": -154.74750992670198
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(+3V3_BT_B): J_SUB4_3"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT8_U0RXD): H8_3"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30710",
+              "position": {
+                "x": 419.74170480915905,
+                "y": -158.85950289617756
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e23",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e9",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1,
+                12
+              ],
+              "obj1Suffix": "(+3V3_BT_B): J_SUB4_3",
+              "obj2Suffix": "(BT8_U0RXD): H8_3"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e23",
+            "69ffb4b957d9a2d0e9"
+          ],
+          "globalIndex": "err30710",
+          "pos": {
+            "x": 419.74170480915905,
+            "y": -158.85950289617756
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(+3V3_BT_B): J_SUB4_3"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_U0RXD): H8_3"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30711",
+              "position": {
+                "x": 419.4646250665676,
+                "y": -160.31787581941646
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e23",
+              "obj1Type": "Hole",
+              "obj2": "69ffb4b957d9a2d0e9",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                12,
+                1
+              ],
+              "obj1Suffix": "(+3V3_BT_B): J_SUB4_3",
+              "obj2Suffix": "(BT8_U0RXD): H8_3"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e23",
+            "69ffb4b957d9a2d0e9"
+          ],
+          "globalIndex": "err30711",
+          "pos": {
+            "x": 419.4646250665676,
+            "y": -160.31787581941646
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(+3V3_BT_B): J_SUB4_4"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT8_U0RXD): H8_3"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30714",
+              "position": {
+                "x": 419.74170480915905,
+                "y": -156.14049710382244
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e24",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e9",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1,
+                12
+              ],
+              "obj1Suffix": "(+3V3_BT_B): J_SUB4_4",
+              "obj2Suffix": "(BT8_U0RXD): H8_3"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e24",
+            "69ffb4b957d9a2d0e9"
+          ],
+          "globalIndex": "err30714",
+          "pos": {
+            "x": 419.74170480915905,
+            "y": -156.14049710382244
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(+3V3_BT_B): J_SUB4_4"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_U0RXD): H8_3"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30715",
+              "position": {
+                "x": 419.4646250665676,
+                "y": -154.68212418058354
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e24",
+              "obj1Type": "Hole",
+              "obj2": "69ffb4b957d9a2d0e9",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                12,
+                1
+              ],
+              "obj1Suffix": "(+3V3_BT_B): J_SUB4_4",
+              "obj2Suffix": "(BT8_U0RXD): H8_3"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e24",
+            "69ffb4b957d9a2d0e9"
+          ],
+          "globalIndex": "err30715",
+          "pos": {
+            "x": 419.4646250665676,
+            "y": -154.68212418058354
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(BT7_SCK): J_SUB4_5"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT8_3V3): H8_4"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30718",
+              "position": {
+                "x": 428.8634860139798,
+                "y": -159.05687389107902
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e25",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e8",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1,
+                12
+              ],
+              "obj1Suffix": "(BT7_SCK): J_SUB4_5",
+              "obj2Suffix": "(BT8_3V3): H8_4"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e25",
+            "69ffb4b957d9a2d0e8"
+          ],
+          "globalIndex": "err30718",
+          "pos": {
+            "x": 428.8634860139798,
+            "y": -159.05687389107902
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(BT7_SCK): J_SUB4_5"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_3V3): H8_4"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30719",
+              "position": {
+                "x": 428.14390842674726,
+                "y": -160.04260004310933
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e25",
+              "obj1Type": "Hole",
+              "obj2": "69ffb4b957d9a2d0e8",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                12,
+                1
+              ],
+              "obj1Suffix": "(BT7_SCK): J_SUB4_5",
+              "obj2Suffix": "(BT8_3V3): H8_4"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e25",
+            "69ffb4b957d9a2d0e8"
+          ],
+          "globalIndex": "err30719",
+          "pos": {
+            "x": 428.14390842674726,
+            "y": -160.04260004310933
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_SCK): J_SUB4_6"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT8_3V3): H8_4"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30722",
+              "position": {
+                "x": 428.8634860139798,
+                "y": -155.94312610892098
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e26",
+              "obj1Type": "TH Pad",
+              "obj2": "69ffb4b957d9a2d0e8",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                1,
+                12
+              ],
+              "obj1Suffix": "(BT8_SCK): J_SUB4_6",
+              "obj2Suffix": "(BT8_3V3): H8_4"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e26",
+            "69ffb4b957d9a2d0e8"
+          ],
+          "globalIndex": "err30722",
+          "pos": {
+            "x": 428.8634860139798,
+            "y": -155.94312610892098
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to TH Pad",
+          "ruleName": "copperThickness1oz",
+          "ruleTypeName": "Safe Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(BT8_SCK): J_SUB4_6"
+          },
+          "obj2": {
+            "typeName": "TH Pad",
+            "suffix": "(BT8_3V3): H8_4"
+          },
+          "layer": "Top Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 6.9mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30723",
+              "position": {
+                "x": 428.14390842674726,
+                "y": -154.95739995689067
+              },
+              "name": "copperThickness1oz",
+              "obj1": "8b29e850b209be33e26",
+              "obj1Type": "Hole",
+              "obj2": "69ffb4b957d9a2d0e8",
+              "obj2Type": "TH Pad",
+              "minDistance": 0,
+              "clearance": 0.69291,
+              "errorType": "Safe Spacing",
+              "layerIds": [
+                12,
+                1
+              ],
+              "obj1Suffix": "(BT8_SCK): J_SUB4_6",
+              "obj2Suffix": "(BT8_3V3): H8_4"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e26",
+            "69ffb4b957d9a2d0e8"
+          ],
+          "globalIndex": "err30723",
+          "pos": {
+            "x": 428.14390842674726,
+            "y": -154.95739995689067
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad"
+        }
+      ],
+      "count": 18,
+      "title": [
+        "Hole",
+        "to",
+        "TH Pad",
+        "(18)"
+      ],
+      "visible": true
+    },
+    {
+      "name": "Hole to Hole",
+      "list": [
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to Hole",
+          "ruleName": "otherClearance",
+          "ruleTypeName": "Other Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(GND): J_MB3_2"
+          },
+          "layer": "Multi-Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 11.8mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30690",
+              "position": {
+                "x": 201.937,
+                "y": -506.8503
+              },
+              "name": "otherClearance",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "Hole",
+              "obj2": "6e9ea54e22c3a514e20",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 1.1811,
+              "errorType": "Other Spacing",
+              "layerIds": [
+                12
+              ],
+              "line": {
+                "_start": {
+                  "x": 201.937,
+                  "y": -506.8503
+                },
+                "_end": {
+                  "x": 201.937,
+                  "y": -506.8503
+                }
+              },
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(GND): J_MB3_2"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e20"
+          ],
+          "globalIndex": "err30690",
+          "pos": {
+            "x": 201.937,
+            "y": -506.8503
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Hole"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to Hole",
+          "ruleName": "otherClearance",
+          "ruleTypeName": "Other Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(GND): J_MB3_1"
+          },
+          "layer": "Multi-Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 11.8mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30691",
+              "position": {
+                "x": 194.063,
+                "y": -506.8503
+              },
+              "name": "otherClearance",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "Hole",
+              "obj2": "6e9ea54e22c3a514e19",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 1.1811,
+              "errorType": "Other Spacing",
+              "layerIds": [
+                12
+              ],
+              "line": {
+                "_start": {
+                  "x": 194.063,
+                  "y": -506.8503
+                },
+                "_end": {
+                  "x": 194.063,
+                  "y": -506.8503
+                }
+              },
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(GND): J_MB3_1"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e19"
+          ],
+          "globalIndex": "err30691",
+          "pos": {
+            "x": 194.063,
+            "y": -506.8503
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Hole"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to Hole",
+          "ruleName": "otherClearance",
+          "ruleTypeName": "Other Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(+3V3_BT_B): J_MB3_4"
+          },
+          "layer": "Multi-Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 11.8mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30693",
+              "position": {
+                "x": 201.937,
+                "y": -498.9763
+              },
+              "name": "otherClearance",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "Hole",
+              "obj2": "6e9ea54e22c3a514e22",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 1.1811,
+              "errorType": "Other Spacing",
+              "layerIds": [
+                12
+              ],
+              "line": {
+                "_start": {
+                  "x": 201.937,
+                  "y": -498.9763
+                },
+                "_end": {
+                  "x": 201.937,
+                  "y": -498.9763
+                }
+              },
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(+3V3_BT_B): J_MB3_4"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e22"
+          ],
+          "globalIndex": "err30693",
+          "pos": {
+            "x": 201.937,
+            "y": -498.9763
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Hole"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to Hole",
+          "ruleName": "otherClearance",
+          "ruleTypeName": "Other Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(GND): e122"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(+3V3_BT_B): J_MB3_3"
+          },
+          "layer": "Multi-Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "0mil",
+              "shouldBe": ">= 11.8mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30697",
+              "position": {
+                "x": 194.063,
+                "y": -498.9763
+              },
+              "name": "otherClearance",
+              "obj1": "d34f5e24e73d42ea",
+              "obj1Type": "Hole",
+              "obj2": "6e9ea54e22c3a514e21",
+              "obj2Type": "Hole",
+              "minDistance": 0,
+              "clearance": 1.1811,
+              "errorType": "Other Spacing",
+              "layerIds": [
+                12
+              ],
+              "line": {
+                "_start": {
+                  "x": 194.063,
+                  "y": -498.9763
+                },
+                "_end": {
+                  "x": 194.063,
+                  "y": -498.9763
+                }
+              },
+              "obj1Suffix": "(GND): e122",
+              "obj2Suffix": "(+3V3_BT_B): J_MB3_3"
+            }
+          },
+          "objs": [
+            "d34f5e24e73d42ea",
+            "6e9ea54e22c3a514e21"
+          ],
+          "globalIndex": "err30697",
+          "pos": {
+            "x": 194.063,
+            "y": -498.9763
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Hole"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to Hole",
+          "ruleName": "otherClearance",
+          "ruleTypeName": "Other Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(GND): J_SUB4_1"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT8_U0TXD): H8_2"
+          },
+          "layer": "Multi-Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "3.6mil",
+              "shouldBe": ">= 11.8mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30701",
+              "position": {
+                "x": 410.7233410367118,
+                "y": -159.56661368761573
+              },
+              "name": "otherClearance",
+              "obj1": "8b29e850b209be33e21",
+              "obj1Type": "Hole",
+              "obj2": "69ffb4b957d9a2d0e10",
+              "obj2Type": "Hole",
+              "minDistance": 0.36329323455532453,
+              "clearance": 1.1811,
+              "errorType": "Other Spacing",
+              "layerIds": [
+                12
+              ],
+              "line": {
+                "_start": {
+                  "x": 410.783350013648,
+                  "y": -159.73806168630773
+                },
+                "_end": {
+                  "x": 410.66333205977566,
+                  "y": -159.39516568892373
+                }
+              },
+              "obj1Suffix": "(GND): J_SUB4_1",
+              "obj2Suffix": "(BT8_U0TXD): H8_2"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e21",
+            "69ffb4b957d9a2d0e10"
+          ],
+          "globalIndex": "err30701",
+          "pos": {
+            "x": 410.7233410367118,
+            "y": -159.56661368761573
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Hole"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to Hole",
+          "ruleName": "otherClearance",
+          "ruleTypeName": "Other Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(GND): J_SUB4_2"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT8_U0TXD): H8_2"
+          },
+          "layer": "Multi-Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "3.6mil",
+              "shouldBe": ">= 11.8mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30705",
+              "position": {
+                "x": 410.7233410367118,
+                "y": -155.43338631238427
+              },
+              "name": "otherClearance",
+              "obj1": "8b29e850b209be33e22",
+              "obj1Type": "Hole",
+              "obj2": "69ffb4b957d9a2d0e10",
+              "obj2Type": "Hole",
+              "minDistance": 0.36329323455532453,
+              "clearance": 1.1811,
+              "errorType": "Other Spacing",
+              "layerIds": [
+                12
+              ],
+              "line": {
+                "_start": {
+                  "x": 410.783350013648,
+                  "y": -155.26193831369227
+                },
+                "_end": {
+                  "x": 410.66333205977566,
+                  "y": -155.60483431107627
+                }
+              },
+              "obj1Suffix": "(GND): J_SUB4_2",
+              "obj2Suffix": "(BT8_U0TXD): H8_2"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e22",
+            "69ffb4b957d9a2d0e10"
+          ],
+          "globalIndex": "err30705",
+          "pos": {
+            "x": 410.7233410367118,
+            "y": -155.43338631238427
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Hole"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to Hole",
+          "ruleName": "otherClearance",
+          "ruleTypeName": "Other Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(+3V3_BT_B): J_SUB4_3"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT8_U0RXD): H8_3"
+          },
+          "layer": "Multi-Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "2mil",
+              "shouldBe": ">= 11.8mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30709",
+              "position": {
+                "x": 419.6065973769338,
+                "y": -159.57062316445425
+              },
+              "name": "otherClearance",
+              "obj1": "8b29e850b209be33e23",
+              "obj1Type": "Hole",
+              "obj2": "69ffb4b957d9a2d0e9",
+              "obj2Type": "Hole",
+              "minDistance": 0.19952722953269184,
+              "clearance": 1.1811,
+              "errorType": "Other Spacing",
+              "layerIds": [
+                12
+              ],
+              "line": {
+                "_start": {
+                  "x": 419.58797615699115,
+                  "y": -159.66863351594375
+                },
+                "_end": {
+                  "x": 419.6252185968764,
+                  "y": -159.47261281296474
+                }
+              },
+              "obj1Suffix": "(+3V3_BT_B): J_SUB4_3",
+              "obj2Suffix": "(BT8_U0RXD): H8_3"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e23",
+            "69ffb4b957d9a2d0e9"
+          ],
+          "globalIndex": "err30709",
+          "pos": {
+            "x": 419.6065973769338,
+            "y": -159.57062316445425
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Hole"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to Hole",
+          "ruleName": "otherClearance",
+          "ruleTypeName": "Other Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(+3V3_BT_B): J_SUB4_4"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT8_U0RXD): H8_3"
+          },
+          "layer": "Multi-Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "2mil",
+              "shouldBe": ">= 11.8mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30713",
+              "position": {
+                "x": 419.6065973769338,
+                "y": -155.42937683554575
+              },
+              "name": "otherClearance",
+              "obj1": "8b29e850b209be33e24",
+              "obj1Type": "Hole",
+              "obj2": "69ffb4b957d9a2d0e9",
+              "obj2Type": "Hole",
+              "minDistance": 0.19952722953269184,
+              "clearance": 1.1811,
+              "errorType": "Other Spacing",
+              "layerIds": [
+                12
+              ],
+              "line": {
+                "_start": {
+                  "x": 419.58797615699115,
+                  "y": -155.33136648405625
+                },
+                "_end": {
+                  "x": 419.6252185968764,
+                  "y": -155.52738718703526
+                }
+              },
+              "obj1Suffix": "(+3V3_BT_B): J_SUB4_4",
+              "obj2Suffix": "(BT8_U0RXD): H8_3"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e24",
+            "69ffb4b957d9a2d0e9"
+          ],
+          "globalIndex": "err30713",
+          "pos": {
+            "x": 419.6065973769338,
+            "y": -155.42937683554575
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Hole"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to Hole",
+          "ruleName": "otherClearance",
+          "ruleTypeName": "Other Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(BT7_SCK): J_SUB4_5"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT8_3V3): H8_4"
+          },
+          "layer": "Multi-Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "10.7mil",
+              "shouldBe": ">= 11.8mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30717",
+              "position": {
+                "x": 428.50171002335077,
+                "y": -159.55245916425469
+              },
+              "name": "otherClearance",
+              "obj1": "8b29e850b209be33e25",
+              "obj1Type": "Hole",
+              "obj2": "69ffb4b957d9a2d0e8",
+              "obj2Type": "Hole",
+              "minDistance": 1.066507143438093,
+              "clearance": 1.1811,
+              "errorType": "Other Spacing",
+              "layerIds": [
+                12
+              ],
+              "line": {
+                "_start": {
+                  "x": 428.18729829695576,
+                  "y": -159.983161657928
+                },
+                "_end": {
+                  "x": 428.8161217497458,
+                  "y": -159.12175667058133
+                }
+              },
+              "obj1Suffix": "(BT7_SCK): J_SUB4_5",
+              "obj2Suffix": "(BT8_3V3): H8_4"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e25",
+            "69ffb4b957d9a2d0e8"
+          ],
+          "globalIndex": "err30717",
+          "pos": {
+            "x": 428.50171002335077,
+            "y": -159.55245916425469
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Hole"
+        },
+        {
+          "visible": true,
+          "errorType": "Clearance Error",
+          "errorObjType": "Hole to Hole",
+          "ruleName": "otherClearance",
+          "ruleTypeName": "Other Spacing",
+          "obj1": {
+            "typeName": "Hole",
+            "suffix": "(BT8_SCK): J_SUB4_6"
+          },
+          "obj2": {
+            "typeName": "Hole",
+            "suffix": "(BT8_3V3): H8_4"
+          },
+          "layer": "Multi-Layer",
+          "explanation": {
+            "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+            "param": {
+              "minDistance": "10.7mil",
+              "shouldBe": ">= 11.8mil",
+              "obj1": "Object 1",
+              "obj2": "object 2",
+              "type": "ClearanceError"
+            },
+            "errData": {
+              "globalIndex": "err30721",
+              "position": {
+                "x": 428.50171002335077,
+                "y": -155.44754083574531
+              },
+              "name": "otherClearance",
+              "obj1": "8b29e850b209be33e26",
+              "obj1Type": "Hole",
+              "obj2": "69ffb4b957d9a2d0e8",
+              "obj2Type": "Hole",
+              "minDistance": 1.066507143438093,
+              "clearance": 1.1811,
+              "errorType": "Other Spacing",
+              "layerIds": [
+                12
+              ],
+              "line": {
+                "_start": {
+                  "x": 428.18729829695576,
+                  "y": -155.016838342072
+                },
+                "_end": {
+                  "x": 428.8161217497458,
+                  "y": -155.87824332941867
+                }
+              },
+              "obj1Suffix": "(BT8_SCK): J_SUB4_6",
+              "obj2Suffix": "(BT8_3V3): H8_4"
+            }
+          },
+          "objs": [
+            "8b29e850b209be33e26",
+            "69ffb4b957d9a2d0e8"
+          ],
+          "globalIndex": "err30721",
+          "pos": {
+            "x": 428.50171002335077,
+            "y": -155.44754083574531
+          },
+          "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Hole"
+        }
+      ],
+      "count": 10,
+      "title": [
+        "Hole",
+        "to",
+        "Hole",
+        "(10)"
+      ],
+      "visible": true
+    }
+  ],
+  "visible": true,
+  "count": 41,
+  "title": [
+    "Clearance Error",
+    "(41)"
+  ]
+}
